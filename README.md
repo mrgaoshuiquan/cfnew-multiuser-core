@@ -10,7 +10,7 @@
 **如果你的后端是 Pages：**
 1. 打开 https://dash.cloudflare.com 并登录。
 2. 左边菜单 **Workers 和 Pages** → 点你的那个 Pages 项目。
-3. 点 **创建部署**（Create deployment），把 `backend-pages-multiuser.zip` 拖进去上传，点部署。
+3. 点 **创建部署**（Create deployment），把 `pages.zip` 拖进去上传，点部署。
 4. 不要改任何环境变量：`u`（你自己的 UUID）和 KV 绑定（名称 `C`）都保持原样。
 
 **如果你的后端是 Worker：**
